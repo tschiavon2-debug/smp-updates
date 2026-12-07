@@ -1,11 +1,9 @@
 {
- "versao": "17.3",
+ "versao": "17.4",
  "url": "pacote.zip",
- "sha256": "bc1961f1ea9790932a4e11302a6bbb6bcd859651848fc0b80095ff1a85acffc5",
+ "sha256": "15640c8aca2df9af833b613f8ef1b257253f46bb8cc89066d904826d039c24ca",
  "novidades": [
-  "Atualização automática ligada",
-  "Volume na tela do player",
-  "Aba Álbuns na Biblioteca",
-  "Modo live: só o widget, PC mais leve"
+  "Bem mais leve durante a live com o Serato",
+  "Modo live: deixa só o widget aberto"
  ]
 }
