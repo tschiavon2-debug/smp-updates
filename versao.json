@@ -1,0 +1,11 @@
+{
+ "versao": "17.3",
+ "url": "pacote.zip",
+ "sha256": "bc1961f1ea9790932a4e11302a6bbb6bcd859651848fc0b80095ff1a85acffc5",
+ "novidades": [
+  "Atualização automática ligada",
+  "Volume na tela do player",
+  "Aba Álbuns na Biblioteca",
+  "Modo live: só o widget, PC mais leve"
+ ]
+}
