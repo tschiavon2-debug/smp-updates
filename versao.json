@@ -1,11 +1,10 @@
 {
- "versao": "17.6",
+ "versao": "17.7",
  "url": "pacote.zip",
- "sha256": "86cc91a647df3ee803cc26e06f67cadb2c6b44e9a8e84469654bb719af4673c0",
+ "sha256": "7c422b77a0c8cd63104e5672b59e02cdf0d46c56fa3942511380d8b0c7c698ac",
  "novidades": [
-  "Aba Álbuns: selecionar, juntar e tocar álbuns",
-  "Singles e Ao vivo agora abrem",
-  "BPM sem casas decimais",
-  "Mais leve durante a live com o Serato"
+  "Mover músicas para um álbum, uma ou várias de uma vez",
+  "Singles: achar os álbuns automático",
+  "Aba Álbuns: selecionar, juntar e tocar álbuns"
  ]
 }
