@@ -1,9 +1,11 @@
 {
- "versao": "17.4",
+ "versao": "17.6",
  "url": "pacote.zip",
- "sha256": "15640c8aca2df9af833b613f8ef1b257253f46bb8cc89066d904826d039c24ca",
+ "sha256": "86cc91a647df3ee803cc26e06f67cadb2c6b44e9a8e84469654bb719af4673c0",
  "novidades": [
-  "Bem mais leve durante a live com o Serato",
-  "Modo live: deixa só o widget aberto"
+  "Aba Álbuns: selecionar, juntar e tocar álbuns",
+  "Singles e Ao vivo agora abrem",
+  "BPM sem casas decimais",
+  "Mais leve durante a live com o Serato"
  ]
 }
