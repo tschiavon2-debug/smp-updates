@@ -1,10 +1,12 @@
 {
- "versao": "17.7",
+ "versao": "18.3",
  "url": "pacote.zip",
- "sha256": "7c422b77a0c8cd63104e5672b59e02cdf0d46c56fa3942511380d8b0c7c698ac",
+ "sha256": "c4c5663f5ac6301ab00c09494a7388bd2769a1a9539aba98b3bc78c50d72f132",
  "novidades": [
-  "Mover músicas para um álbum, uma ou várias de uma vez",
-  "Singles: achar os álbuns automático",
-  "Aba Álbuns: selecionar, juntar e tocar álbuns"
+  "Nova aba Mashup: voz de uma música no beat de outra, com prévia ao vivo",
+  "Separador de voz pela placa de vídeo NVIDIA (bem mais rápido)",
+  "Player: clicar no nome/artista leva até a música; lápis para editar",
+  "Foto própria em pastas e sets",
+  "Selecionar músicas arrastando, como no Windows"
  ]
 }
