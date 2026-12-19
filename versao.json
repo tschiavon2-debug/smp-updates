@@ -1,11 +1,11 @@
 {
- "versao": "18.6",
+ "versao": "18.7",
  "url": "pacote.zip",
- "sha256": "60e4f88f000ec91619042fa3326e3e101fd59e9ea74c0eecae37301661dd38c7",
+ "sha256": "28d1d9bdddbc9d79ee3d07b6852c080569d5d8149a2af3542e6edc6795c28d7b",
  "novidades": [
-  "YouTube bloqueou o download? Mensagem clara e painel Ajustes › YouTube para resolver",
-  "O baixador do YouTube agora se atualiza sozinho",
-  "O app percebe sozinho quando você mexe nas pastas pelo Windows",
-  "Músicas movidas de pasta são reencontradas e os sets continuam inteiros"
+  "Login do YouTube: mensagens exatas (navegador não existe, está aberto ou foi barrado pelo Windows)",
+  "YouTube bloqueou o download? Painel Ajustes › YouTube para resolver",
+  "O baixador do YouTube se atualiza sozinho",
+  "O app percebe sozinho quando você mexe nas pastas pelo Windows"
  ]
 }
