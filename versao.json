@@ -1,10 +1,10 @@
 {
- "versao": "18.7",
+ "versao": "18.8",
  "url": "pacote.zip",
- "sha256": "28d1d9bdddbc9d79ee3d07b6852c080569d5d8149a2af3542e6edc6795c28d7b",
+ "sha256": "051158ad57cfb50301e53d5c83dbdf3ca81b78425891a2c9d1b7066c8f79b173",
  "novidades": [
-  "Login do YouTube: mensagens exatas (navegador não existe, está aberto ou foi barrado pelo Windows)",
-  "YouTube bloqueou o download? Painel Ajustes › YouTube para resolver",
+  "Ajustes › YouTube › Entrar no YouTube: login por uma janela do próprio app",
+  "Erro “Failed to decrypt with DPAPI” explicado em português",
   "O baixador do YouTube se atualiza sozinho",
   "O app percebe sozinho quando você mexe nas pastas pelo Windows"
  ]
