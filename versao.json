@@ -1,10 +1,10 @@
 {
- "versao": "18.8",
+ "versao": "18.9",
  "url": "pacote.zip",
- "sha256": "051158ad57cfb50301e53d5c83dbdf3ca81b78425891a2c9d1b7066c8f79b173",
+ "sha256": "46a68a90dd83d4828c88a58919ece5b5368ea0ee486516ffdb7b153974a1f388",
  "novidades": [
+  "Erro “Requested format is not available”: o app instala sozinho o componente que faltava no baixador",
   "Ajustes › YouTube › Entrar no YouTube: login por uma janela do próprio app",
-  "Erro “Failed to decrypt with DPAPI” explicado em português",
   "O baixador do YouTube se atualiza sozinho",
   "O app percebe sozinho quando você mexe nas pastas pelo Windows"
  ]
